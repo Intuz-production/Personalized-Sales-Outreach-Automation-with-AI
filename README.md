@@ -1,16 +1,11 @@
-*Intuz — Your automation partner, one workflow at a time.*
-
-<p align="center">
-  <picture>
-    <img alt="Banner Image" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
-  </picture>
-</p>
-
-[Intuz](https://www.intuz.com) helps organizations orchestrate AI, automation, and enterprise systems through scalable workflows. Our repository showcases proven implementations across healthcare, operations, customer support, document processing, sales, and back-office functions, enabling teams to accelerate automation initiatives without starting from scratch.
-
-[N8N Creator](https://n8n.io/creators/intuz/) · [AI Consulting](https://www.intuz.com/ai-transformation-services/) · [AI Workflow Automation](https://www.intuz.com/workflow-automation-services/) · [For Custom Workflow Automation](https://www.intuz.com/get-started/)
-
 # Automate cold outreach with email personalization using Gemini and Google Sheets
+
+Build personalized cold email campaigns by combining Google Gemini for message personalization with Google Sheets for contact management.
+
+**Import this workflow:** [n8n.io template](https://n8n.io/workflows/6089-automate-cold-outreach-with-email-personalization-using-gemini-and-google-sheets/) · [workflow.json](workflow.json)  
+**Built by [Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)**, n8n Creator. Need it customized? [Talk to us](https://www.intuz.com/get-started/).
+
+![Automate cold outreach with email personalization using Gemini and Google Sheets workflow in the n8n editor](workflow-canvas.png)
 
 This n8n template from Intuz provides a complete and automated solution for powerful cold outreach campaigns.
 
@@ -80,15 +75,22 @@ It drafts them. The workflow writes a personalized subject and body back into yo
 
 See all of Intuz's free n8n templates: https://www.intuz.com/n8n-workflow-automation-templates/
 
-## Connect with us
+## About Intuz
 
-Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate. 
+<p align="center">
+  <img alt="Intuz: your automation partner, one workflow at a time" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
+</p>
 
-* **Website:** https://www.intuz.com/
-* **Email:** [getstarted@intuz.com](mailto:getstarted@intuz.com)
-* **LinkedIn:** https://www.linkedin.com/company/intuz/
-* **Get Started:** https://n8n.partnerlinks.io/intuz
+Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate.
 
-## For Custom Workflow Automation
+- [Free n8n workflow templates from Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)
+- [Intuz on n8n.io](https://n8n.io/creators/intuz/)
+- [Workflow automation services](https://www.intuz.com/workflow-automation-services/)
+- [AI consulting company](https://www.intuz.com/ai-transformation-services/)
+- [Try n8n Cloud](https://n8n.partnerlinks.io/intuz)
+- Email: [getstarted@intuz.com](mailto:getstarted@intuz.com)
+- LinkedIn: [linkedin.com/company/intuz](https://www.linkedin.com/company/intuz/)
 
-[Click here - Get Started](https://www.intuz.com/get-started/)
+## Need a custom workflow?
+
+[Talk to Intuz about a custom n8n or AI workflow](https://www.intuz.com/get-started/)
